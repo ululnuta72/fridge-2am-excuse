@@ -7,7 +7,7 @@ offers the only defence it has left: shifting the blame sideways.
 import os
 from pathlib import Path
 
-EXCUSE = "Sorry, I'd blame the freezer, but someone visited me four times before 2 AM."
+EXCUSE = "Sorry, I'd blame the freezer, but my logs show four visits before 2 AM."
 
 MAX_CHARACTERS = 100
 MAX_WORDS = 15
